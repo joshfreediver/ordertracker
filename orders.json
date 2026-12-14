@@ -19,15 +19,15 @@
     "orderDate": "2026-12-04",
     "orderNumber": "H00455944763",
     "items": "Oakley Strike Shoes 2 pairs\nLeash kit 3 pairs\nCleaning kit 2 pcs\n\nhttps://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "trackingNumber": "",
-    "trackingLink": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "deliveryEta": "",
-    "inTransit": false,
+    "trackingNumber": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
+    "trackingLink": "https://track.shipveho.com/#/trackingId/5e98ce74ffbef9a09",
+    "deliveryEta": "2026-12-16",
+    "inTransit": true,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:14:16.191Z",
-    "updatedAt": "2026-12-14T12:14:40.577Z",
-    "status": "Shipped"
+    "updatedAt": "2026-12-14T12:23:13.475Z",
+    "status": "ETA Available"
   },
   {
     "id": "11c1755e-e895-49aa-9ee5-a8a291de6304",
