@@ -20,14 +20,14 @@
     "orderNumber": "H00456240536",
     "items": "Marais RX Kambal",
     "trackingNumber": "1Z9E37A61365285075",
-    "trackingLink": "https://www.oakley.com/en-us/guest/order/cb4f7384-d1c2-4f3b-bc3e-09057ccef8fc",
-    "deliveryEta": "",
+    "trackingLink": "https://www.ups.com/track?tracknum=1Z9E37A61365285075&loc=en_US&requester=ST/trackdetails",
+    "deliveryEta": "2026-12-15",
     "inTransit": true,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:55:15.702Z",
-    "updatedAt": "2026-12-14T12:57:38.247Z",
-    "status": "In Transit"
+    "updatedAt": "2026-12-15T16:18:12.044Z",
+    "status": "ETA Available"
   },
   {
     "id": "8573ac37-f01f-4254-b882-f5f65cd0b367",
