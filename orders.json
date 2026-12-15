@@ -128,11 +128,11 @@
     "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?submit=1&tracking-id=2581862253",
     "deliveryEta": "2026-12-15",
     "inTransit": true,
-    "delivered": false,
+    "delivered": true,
     "claimed": false,
     "createdAt": "2026-12-14T12:09:41.103Z",
-    "updatedAt": "2026-12-14T12:09:41.103Z",
-    "status": "ETA Available"
+    "updatedAt": "2026-12-15T16:13:10.983Z",
+    "status": "Delivered"
   },
   {
     "id": "f6a502b8-0aac-411e-b3bb-ba71dc6f630d",
