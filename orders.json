@@ -15,21 +15,6 @@
     "status": "Shipped"
   },
   {
-    "id": "e149d02a-4e9a-4e00-91e9-7d3259beb315",
-    "orderDate": "2026-12-12",
-    "orderNumber": "H00456240536",
-    "items": "Marais RX Kambal",
-    "trackingNumber": "1Z9E37A61365285075",
-    "trackingLink": "https://www.ups.com/track?tracknum=1Z9E37A61365285075&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-15",
-    "inTransit": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:55:15.702Z",
-    "updatedAt": "2026-12-16T05:22:34.614Z",
-    "status": "Delivered"
-  },
-  {
     "id": "ee77c7a0-bd90-4255-9cab-6e9e5f829a58",
     "orderDate": "2026-12-07",
     "orderNumber": "77805844",
