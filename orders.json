@@ -118,20 +118,5 @@
     "createdAt": "2026-12-14T12:14:16.191Z",
     "updatedAt": "2026-12-14T12:23:49.857Z",
     "status": "ETA Available"
-  },
-  {
-    "id": "11c1755e-e895-49aa-9ee5-a8a291de6304",
-    "orderDate": "2026-11-30",
-    "orderNumber": "83360509",
-    "items": "Jeff’s\nRAY-BAN META BLAYZER OPTICS - GEN 2\nFrame: shiny havana\n\nchanged by kambal",
-    "trackingNumber": "https://www.dhl.com/us-en/home/tracking.html?submit=1&tracking-id=2581862253",
-    "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?submit=1&tracking-id=2581862253",
-    "deliveryEta": "2026-12-15",
-    "inTransit": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:09:41.103Z",
-    "updatedAt": "2026-12-16T02:04:23.021Z",
-    "status": "Delivered"
   }
 ]
