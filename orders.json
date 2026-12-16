@@ -30,21 +30,6 @@
     "status": "Delivered"
   },
   {
-    "id": "8573ac37-f01f-4254-b882-f5f65cd0b367",
-    "orderDate": "2026-12-11",
-    "orderNumber": "H00456188000",
-    "items": "12/11/26 \nLattu Shoes and beanies",
-    "trackingNumber": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8941343207661&loc=en_US&requester=ST/trackdetails",
-    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8941343207661&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-15",
-    "inTransit": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:53:16.460Z",
-    "updatedAt": "2026-12-16T02:05:30.578Z",
-    "status": "Delivered"
-  },
-  {
     "id": "ee77c7a0-bd90-4255-9cab-6e9e5f829a58",
     "orderDate": "2026-12-07",
     "orderNumber": "77805844",
